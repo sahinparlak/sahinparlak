@@ -52,8 +52,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@baymedsin"><img src="assets/poster-bay.png" width="392" alt="Bay Medsın — I put software and AI to the test and report the verdict. In Turkish."></a>
-  <a href="https://www.youtube.com/@mrmedsin"><img src="assets/poster-mr.png" width="392" alt="Mr Medsın — I put software and AI to the test and report the verdict. In English."></a>
+  <a href="https://www.youtube.com/@baymedsin"><img src="assets/poster-bay.png" width="392" alt="Bay Medsın — I put software and AI to the test and report the verdict. In Turkish. The poster shows the latest video title, updated daily."></a>
+  <a href="https://www.youtube.com/@mrmedsin"><img src="assets/poster-mr.png" width="392" alt="Mr Medsın — I put software and AI to the test and report the verdict. In English. The poster shows the latest video title, updated daily."></a>
 </p>
 
 <br>
