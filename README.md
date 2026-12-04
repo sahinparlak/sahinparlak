@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/chips.png" width="558" alt="Pediatric surgery resident · building the SALUS desktop app · Bay Medsın episode 0002 · Python, TypeScript, SQL">
+  <img src="assets/chips.png" width="698" alt="Pediatric surgery resident · clinical decision support · medical AI on YouTube · Python, TypeScript, SQL">
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@
 <br>
 
 <p align="center">
-  <a href="https://www.sahinparlak.com"><img src="assets/btn-website.png" width="19.6%" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/mdsahinparlak"><img src="assets/btn-linkedin.png" width="19.6%" alt="LinkedIn"></a>
-  <a href="https://orcid.org/0009-0007-2071-8350"><img src="assets/btn-orcid.png" width="19.6%" alt="ORCID"></a>
+  <a href="https://www.linkedin.com/in/mdsahinparlak"><img src="assets/btn-contact.png" width="24.5%" alt="Contact me on LinkedIn"></a>
+  <a href="https://www.sahinparlak.com"><img src="assets/btn-website.png" width="24.5%" alt="Website"></a>
+  <a href="https://orcid.org/0009-0007-2071-8350"><img src="assets/btn-orcid.png" width="24.5%" alt="ORCID"></a>
 </p>
