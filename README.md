@@ -37,9 +37,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sahinparlak/salus-zero"><img src="assets/poster-salus.png" width="260" alt="SALUS Zero — clinical training simulator and bedside decision companion for medicine where nothing is available."></a>
-  <a href="https://github.com/sahinparlak/tpn-calculator"><img src="assets/poster-tpn.png" width="260" alt="TPN Calculator — configurable parenteral nutrition calculator for neonatal and pediatric patients."></a>
-  <a href="https://github.com/sahinparlak/open-medical-baselines"><img src="assets/poster-omb.png" width="260" alt="Open Medical Baselines — build and evaluation scripts for open, license-checked medical datasets and baseline models."></a>
+  <a href="https://github.com/sahinparlak/salus-zero"><img src="assets/poster-salus.png" width="30.7%" alt="SALUS Zero — clinical training simulator and bedside decision companion for medicine where nothing is available."></a>
+  <a href="https://github.com/sahinparlak/tpn-calculator"><img src="assets/poster-tpn.png" width="30.7%" alt="TPN Calculator — configurable parenteral nutrition calculator for neonatal and pediatric patients."></a>
+  <a href="https://github.com/sahinparlak/open-medical-baselines"><img src="assets/poster-omb.png" width="30.7%" alt="Open Medical Baselines — build and evaluation scripts for open, license-checked medical datasets and baseline models."></a>
 </p>
 
 <br>
@@ -52,14 +52,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@baymedsin"><img src="assets/poster-bay.png" width="392" alt="Bay Medsın — I put software and AI to the test and report the verdict. In Turkish. The poster shows the latest video title, updated daily."></a>
-  <a href="https://www.youtube.com/@mrmedsin"><img src="assets/poster-mr.png" width="392" alt="Mr Medsın — I put software and AI to the test and report the verdict. In English. The poster shows the latest video title, updated daily."></a>
+  <a href="https://www.youtube.com/@baymedsin"><img src="assets/poster-bay.png" width="46.3%" alt="Bay Medsın — I put software and AI to the test and report the verdict. In Turkish. The poster shows the latest video title, updated daily."></a>
+  <a href="https://www.youtube.com/@mrmedsin"><img src="assets/poster-mr.png" width="46.3%" alt="Mr Medsın — I put software and AI to the test and report the verdict. In English. The poster shows the latest video title, updated daily."></a>
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://www.sahinparlak.com"><img src="assets/btn-website.png" width="166" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/mdsahinparlak"><img src="assets/btn-linkedin.png" width="166" alt="LinkedIn"></a>
-  <a href="https://orcid.org/0009-0007-2071-8350"><img src="assets/btn-orcid.png" width="166" alt="ORCID"></a>
+  <a href="https://www.sahinparlak.com"><img src="assets/btn-website.png" width="19.6%" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/mdsahinparlak"><img src="assets/btn-linkedin.png" width="19.6%" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0007-2071-8350"><img src="assets/btn-orcid.png" width="19.6%" alt="ORCID"></a>
 </p>
